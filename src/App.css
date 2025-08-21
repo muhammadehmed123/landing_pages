@@ -1,0 +1,16 @@
+/* App.css - You can add any custom styles here if needed */
+/* Since we're using Tailwind CSS, most styling is handled by utility classes */
+
+/* Optional: Custom styles that aren't covered by Tailwind */
+.hero-arc {
+    /* Add any custom hero arc styles if needed */
+  }
+  
+  /* Optional: Custom animations or transitions */
+  .feature-card {
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .feature-card:hover {
+    transform: translateY(-2px);
+  }
